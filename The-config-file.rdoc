@@ -1,0 +1,42 @@
+=== Join Delay:
+The join delay determines when the bossbar needs to be activated.
+
+This is displayed in ticks (1 second = 20 ticks), if you want no delay then set this to '0'.
+
+  join-delay: 20
+=== Bossbar:
+Here you can configure how the bossbar looks.
+
+    bossbar:
+      style: SOLID
+      color: YELLOW
+      title: ""
+You can choose the following:
+
+*Styles:*
+
+* SOLID
+* SEGMENTED_6
+* SEGMENTED_10
+* SEGMENTED_12
+* SEGMENTED_20
+
+*Colors:*
+
+* BLUE
+* GREEN
+* PINK
+* PURPLE
+* YELLOW
+* RED
+* WHITE
+
+*Title:*
+* Anything that you want (supports placeholders).
+* Leave blank for nothing.
+=== Placeholder:
+Here you can choose which placeholder the plugin listens to for activation of the bossbar.
+So in this example the plugin looks if %axboosters_active_1_audience% is equal to "---", if not the bossbar will activate.
+  placeholder:
+    value: "%axboosters_active_1_audience%"
+    inactive: "---"
